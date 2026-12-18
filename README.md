@@ -56,3 +56,38 @@ Les scripts doivent disposer des droits d'exécution.
 
 Le site doit répondre correctement après le déploiement.
 
+
+## Les scripts
+
+### scripts/deploy.sh
+
+Ce script automatise le déploiement du site :
+- Se place à la racine du dépôt.
+- Récupère les dernières modifications avec git pull.
+- Reconstruit l'image Docker projet-final.
+- Supprime l'ancien conteneur site.
+- Lance un nouveau conteneur sur le port 8081.
+- Vérifie que le site répond avec curl.
+- Affiche un message de réussite ou d'échec.
+
+### scripts/stats.sh
+
+Ce script analyse les journaux du conteneur Docker.
+Il accepte un nom de conteneur en argument et utilise site par défaut.
+
+Il affiche :
+- Le nombre total de requêtes HTTP.
+- Le nombre d'erreurs 404.
+- L'adresse IP la plus active.
+- La page la plus demandée.
+
+Il affiche une erreur si le conteneur n'existe pas ou n'a reçu aucune visite.
+
+## Répartition du travail
+
+| Membre | Tâches | Pull requests |
+|---|---|---|
+| Sephorabongoo | Site, deploy.sh, workflow Docker, titre du README | #10, #13, #14 |
+| faolazidadidi | Dockerfile, stats.sh, README | #15 et les PR des issues #5, #6, #8 |
+
+Chaque Pull Request est relue par l'autre membre : demande de modification, correction, approbation, puis Squash and merge.
