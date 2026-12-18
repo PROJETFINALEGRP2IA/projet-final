@@ -1,4 +1,5 @@
 #!/bin/bash
+# Usage : ./scripts/stats.sh [nom-du-conteneur]  (par défaut : site)
 # Nom du conteneur : premier argument, "site" par défaut
 CONTENEUR="${1:-site}"
 
