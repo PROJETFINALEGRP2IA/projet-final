@@ -5,8 +5,7 @@ Site PHP servi par Apache dans un conteneur Docker.
 Projet réalisé en équipe pour le module Linux et Docker.
 
 ## Description
-Déploiement d'un site web avec GitHub, Linux et Docker.
-
+Ce projet présente la mise en place, la conteneurisation et le déploiement d'un site web PHP avec Docker, Apache et Linux. Le code source est versionné et collaboratif grâce à Git et GitHub.
 ## Équipe
 Projet réalisé par faolazidadidi et Sephorabongoo.
 
