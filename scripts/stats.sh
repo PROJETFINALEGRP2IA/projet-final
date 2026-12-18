@@ -21,3 +21,16 @@ if [ -z "$REQUETES" ]; then
   echo "Erreur : le conteneur '$CONTENEUR' n'a reçu aucune visite."
   exit 1
 fi
+
+
+# Nombre de requêtes : une ligne par requête
+NB_REQUETES=$(echo "$REQUETES" | wc -l)
+
+# Nombre d'erreurs 404 : le champ 9 est le code de réponse
+NB_404=$(echo "$REQUETES" | cut -d' ' -f9 | grep -c '^404$')
+
+# IP la plus active : champ 1, comptée puis triée, on garde la première
+IP_TOP=$(echo "$REQUETES" | cut -d' ' -f1 | sort | uniq -c | sort -rn | head -1 | tr -s ' ' | cut -d' ' -f3)
+
+# Page la plus demandée : champ 7, même principe
+PAGE_TOP=$(echo "$REQUETES" | cut -d' ' -f7 | sort | uniq -c | sort -rn | head -1 | tr -s ' ' | cut -d' ' -f3)
