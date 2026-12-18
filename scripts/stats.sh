@@ -34,3 +34,10 @@ IP_TOP=$(echo "$REQUETES" | cut -d' ' -f1 | sort | uniq -c | sort -rn | head -1 
 
 # Page la plus demandée : champ 7, même principe
 PAGE_TOP=$(echo "$REQUETES" | cut -d' ' -f7 | sort | uniq -c | sort -rn | head -1 | tr -s ' ' | cut -d' ' -f3)
+
+
+# Afficher le bilan
+echo "Requêtes : $NB_REQUETES"
+echo "Erreurs 404 : $NB_404"
+echo "IP la plus active : $IP_TOP"
+echo "Page la plus demandée : $PAGE_TOP"
