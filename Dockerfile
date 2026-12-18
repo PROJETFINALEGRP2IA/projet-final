@@ -1,3 +1,5 @@
+# Dockerfile du projet final : site servi par Apache dans Docker
+
 # Image officielle : Apache + PHP 8.4
 FROM php:8.4-apache
 
