@@ -1,2 +1,6 @@
 # Le dépôt Git n'a rien à faire dans l'image
 .git
+# La documentation n'est pas publiée par Apache
+README.md
+# Les scripts tournent sur le serveur, pas dans le conteneur
+scripts/
