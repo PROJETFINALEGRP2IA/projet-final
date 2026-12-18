@@ -11,7 +11,7 @@ docker rm -f site
 docker run -d --name site -p 8081:80 projet-final
 # Vérifie que le site répond, avec 10 tentatives à 1 seconde d'écart
 if curl -fs --retry 10 --retry-delay 1 --retry-all-errors http://localhost:8081 >/dev/null; then
-    # Annonce la réussite
+# Annonce la réussite
     echo "Déploiement réussi"
 else
     # Annonce l'échec
